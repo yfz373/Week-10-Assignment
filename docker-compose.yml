@@ -1,0 +1,10 @@
+services:
+  web:
+    image: yfz0681/nextjs-week10-app:v1
+    container_name: nextjs-week10-deployed
+    ports:
+      - "80:3000"
+    env_file:
+      - .env.local
+    restart: unless-stopped
+    
